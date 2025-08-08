@@ -1,0 +1,8 @@
+[
+        { "band": "Band 1", "min": 0, "max": 599 },
+            { "band": "Band 3", "min": 1200, "max": 1949 },
+                { "band": "Band 7", "min": 2750, "max": 3449 },
+                    { "band": "Band 20", "min": 6150, "max": 6449 }
+                    ]
+                    
+]
